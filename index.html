@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Age Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Age Calculator</h1>
+    <p>Discover your exact age and explore fascinating details about your journey through time</p>
+
+    <div class="input-section">
+      <label for="birthdate">Select Your Birth Date</label>
+      <input type="date" id="birthdate" />
+      <div class="buttons">
+        <button onclick="calculateAge()">⏱ Calculate Age</button>
+        <button onclick="resetForm()">Reset</button>
+      </div>
+    </div>
+
+    <div id="results" class="results hidden">
+      <h2>Your Age</h2>
+      <div class="age-display">
+        <div><span id="years">0</span><p>YEARS</p></div>
+        <div><span id="months">0</span><p>MONTHS</p></div>
+        <div><span id="days">0</span><p>DAYS</p></div>
+      </div>
+
+      <div class="extras">
+        <div>
+          <h3>Birth Day</h3>
+          <p id="birthday">--</p>
+        </div>
+        <div>
+          <h3>Days Lived</h3>
+          <p id="daysLived">--</p>
+        </div>
+        <div>
+          <h3>Next Birthday</h3>
+          <p id="nextBirthday">--</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
